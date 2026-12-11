@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reels Lock</string>
+    <string name="service_label">Reels Lock</string>
+    <string name="service_description">Watches the Instagram app and sends you back to your feed whenever Reels opens. It only looks at Instagram\'s screen, and it doesn\'t collect, store or send anything.</string>
+    <string name="enable_button">Turn on blocker (Accessibility settings)</string>
+    <string name="set_pin">Set PIN</string>
+    <string name="unlock">Unlock Reels for 10 minutes</string>
+    <string name="lock_now">Lock now</string>
+    <string name="help">How to turn it on: tap the button above, open "Downloaded apps" (or "Installed apps"), choose Reels Lock and switch it on.\n\nTo stop it being killed in the background, open App info for Reels Lock, then Battery, and choose Unrestricted.</string>
+</resources>
